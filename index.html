@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANIME SELL | Custom Anime PFPs, Banners & Reels</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">ANIME<span>SELL</span></h1>
+            <nav>
+                <a href="#order">Order Now</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#how-it-works">How it Works</a>
+                <a href="#about">About</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Custom Edited <span>Anime PFPs</span> & High-Energy <span>Shorts/Reels</span></h2>
+            <p>Stand out on YouTube, Instagram, and Discord with personalized, high-definition anime edits crafted to perfection.</p>
+            <a href="#order" class="btn-primary">Create Your Order</a>
+        </div>
+    </section>
+
+    <!-- Order Configurator Section -->
+    <section id="order" class="section">
+        <div class="container">
+            <h2 class="section-title">Customize Your Order</h2>
+            <div class="order-grid">
+                
+                <!-- Left Side: Form -->
+                <form id="orderForm" class="card form-card">
+                    <div class="form-group">
+                        <label for="characterSelect">1. Choose Your Anime Character</label>
+                        <select id="characterSelect" required>
+                            <option value="">-- Select a Character --</option>
+                            <option value="Lelouch Lamperouge (Code Geass)">Lelouch Lamperouge (Code Geass)</option>
+                            <option value="Monkey D. Luffy (One Piece)">Monkey D. Luffy (One Piece)</option>
+                            <option value="Levi Ackerman (Attack on Titan)">Levi Ackerman (Attack on Titan)</option>
+                            <option value="L Lawliet (Death Note)">L Lawliet (Death Note)</option>
+                            <option value="Roronoa Zoro (One Piece)">Roronoa Zoro (One Piece)</option>
+                            <option value="Killua Zoldyck (Hunter x Hunter)">Killua Zoldyck (Hunter x Hunter)</option>
+                            <option value="Rintarou Okabe (Steins;Gate)">Rintarou Okabe (Steins;Gate)</option>
+                            <option value="Light Yagami (Death Note)">Light Yagami (Death Note)</option>
+                            <option value="Edward Elric (Fullmetal Alchemist)">Edward Elric (Fullmetal Alchemist)</option>
+                            <option value="Naruto Uzumaki (Naruto)">Naruto Uzumaki (Naruto)</option>
+                            <option value="Guts (Berserk)">Guts (Berserk)</option>
+                            <option value="Gintoki Sakata (Gintama)">Gintoki Sakata (Gintama)</option>
+                            <option value="Eren Yeager (Attack on Titan)">Eren Yeager (Attack on Titan)</option>
+                            <option value="Kurisu Makise (Steins;Gate)">Kurisu Makise (Steins;Gate)</option>
+                            <option value="Itachi Uchiha (Naruto)">Itachi Uchiha (Naruto)</option>
+                            <option value="Satoru Gojo (Jujutsu Kaisen)">Satoru Gojo (Jujutsu Kaisen)</option>
+                            <option value="Mikasa Ackerman (Attack on Titan)">Mikasa Ackerman (Attack on Titan)</option>
+                            <option value="Spike Spiegel (Cowboy Bebop)">Spike Spiegel (Cowboy Bebop)</option>
+                            <option value="Rem (Re:Zero)">Rem (Re:Zero)</option>
+                            <option value="Saitama (One-Punch Man)">Saitama (One-Punch Man)</option>
+                            <option value="Sung Jin-woo (Solo Leveling)">Sung Jin-woo (Solo Leveling)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="packageSelect">2. Select Package</label>
+                        <select id="packageSelect" required>
+                            <option value="Anime PFP - ₹25">Anime PFP — ₹25</option>
+                            <option value="PFP + Banner - ₹45">PFP + Banner Combo — ₹45</option>
+                            <option value="Mini Clips (Up to 2m) - ₹45">Mini Clips (Up to 2 min) — ₹45</option>
+                            <option value="Mid Clips (2m to 6m) - ₹65">Mid Clips (2 min to 6 min) — ₹65</option>
+                            <option value="Maxi Clips (6m to 12m) - ₹89">Maxi Clips (6 min to 12 min) — ₹89</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customName">3. Name to Print on PFP / Banner</label>
+                        <input type="text" id="customName" placeholder="e.g., ShadowGamer, Arjun, etc." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="paymentMethod">4. Select Payment Option</label>
+                        <select id="paymentMethod" required>
+                            <option value="UPI (GPay / PhonePe / Paytm)">UPI (GPay / PhonePe / Paytm)</option>
+                            <option value="QR Code Scan">QR Code Scan</option>
+                            <option value="Bank Transfer / IMPS">Bank Transfer / IMPS</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-primary full-width">Generate Token Number</button>
+                </form>
+
+                <!-- Right Side: Live Character Preview & Token Receipt -->
+                <div class="preview-column">
+                    <div class="card preview-card" id="characterDisplayCard">
+                        <h3>Selected Character Preview</h3>
+                        <div class="image-wrapper">
+                            <img id="previewImage" src="https://placehold.co/400x400/1a1a2e/ff2e63?text=Select+a+Character" alt="Character Preview">
+                            <div id="liveNameOverlay" class="name-overlay">YOUR NAME</div>
+                        </div>
+                        <p id="previewCaption">Choose a character from the dropdown to preview.</p>
+                    </div>
+
+                    <!-- Generated Token Box (Hidden initially) -->
+                    <div class="card token-card hidden" id="tokenBox">
+                        <div class="token-header">
+                            <span>ORDER TOKEN GENERATED</span>
+                            <h3 id="tokenNumberDisplay">#AS-0000</h3>
+                        </div>
+                        <div class="token-details" id="tokenSummary"></div>
+                        <button id="whatsappSubmitBtn" class="btn-whatsapp full-width">
+                            Submit Token via WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Affordable Pricing Plans</h2>
+            <div class="pricing-grid">
+                
+                <div class="card price-card">
+                    <h3>Anime PFP</h3>
+                    <div class="price">₹25</div>
+                    <ul>
+                        <li>✔ 1 High-Quality Profile Picture</li>
+                        <li>✔ Custom Name Typography</li>
+                        <li>✔ 1 Revision Included</li>
+                        <li>✔ Delivery in 24 Hours</li>
+                    </ul>
+                    <button class="btn-outline" onclick="selectPackage('Anime PFP - ₹25')">Select Plan</button>
+                </div>
+
+                <div class="card price-card popular">
+                    <span class="badge">Best Value</span>
+                    <h3>PFP + Banner</h3>
+                    <div class="price">₹45</div>
+                    <ul>
+                        <li>✔ Matching PFP + Channel Banner</li>
+                        <li>✔ Custom Name & Social Handles</li>
+                        <li>✔ 2 Revisions Included</li>
+                        <li>✔ Delivery in 48 Hours</li>
+                    </ul>
+                    <button class="btn-primary" onclick="selectPackage('PFP + Banner - ₹45')">Select Plan</button>
+                </div>
+
+                <div class="card price-card">
+                    <h3>Mini Clips</h3>
+                    <div class="price">₹45</div>
+                    <ul>
+                        <li>✔ YouTube Shorts / Reels (Up to 2 min)</li>
+                        <li>✔ Custom Beat-Synced Audio</li>
+                        <li>✔ 3 Revisions Included</li>
+                        <li>✔ Smooth Transitions & CC</li>
+                    </ul>
+                    <button class="btn-outline" onclick="selectPackage('Mini Clips (Up to 2m) - ₹45')">Select Plan</button>
+                </div>
+
+                <div class="card price-card">
+                    <h3>Mid Clips</h3>
+                    <div class="price">₹65</div>
+                    <ul>
+                        <li>✔ YouTube Shorts / Reels (2 to 6 min)</li>
+                        <li>✔ Custom Beat-Synced Audio</li>
+                        <li>✔ 3 Revisions Included</li>
+                        <li>✔ 1080p 60FPS Render</li>
+                    </ul>
+                    <button class="btn-outline" onclick="selectPackage('Mid Clips (2m to 6m) - ₹65')">Select Plan</button>
+                </div>
+
+                <div class="card price-card">
+                    <h3>Maxi Clips</h3>
+                    <div class="price">₹89</div>
+                    <ul>
+                        <li>✔ Long Edits / AMVs (6 to 12 min)</li>
+                        <li>✔ Custom Audio & SFX</li>
+                        <li>✔ 4 Revisions Included</li>
+                        <li>✔ Priority Editing</li>
+                    </ul>
+                    <button class="btn-outline" onclick="selectPackage('Maxi Clips (6m to 12m) - ₹89')">Select Plan</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps-grid">
+                <div class="card step-card">
+                    <div class="step-num">STEP 1</div>
+                    <h3>Visit Our Website</h3>
+                    <p>Explore our packages and pick the format that fits your channel or social profile.</p>
+                </div>
+                <div class="card step-card">
+                    <div class="step-num">STEP 2</div>
+                    <h3>Choose Your ANIME Character</h3>
+                    <p>Select your favorite character, enter your custom name, and generate your instant Order Token.</p>
+                </div>
+                <div class="card step-card">
+                    <div class="step-num">STEP 3</div>
+                    <h3>Get Your Job Done</h3>
+                    <p>Send your Token directly to our WhatsApp, complete payment, and receive your HD edit on time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section bg-alt">
+        <div class="container about-box">
+            <h2 class="section-title">About ANIME SELL & Authenticity</h2>
+            <p>
+                At <strong>ANIME SELL</strong>, every profile picture, banner, and video edit is <strong>100% hand-crafted from scratch</strong>—never copied or slapped together with low-effort templates. We use professional color grading (CC), custom typography, optical flow velocity, and beat-synced sound design to ensure your brand stands out.
+            </p>
+            <div class="stats-row">
+                <div class="stat">
+                    <h4>500+</h4>
+                    <span>Edits Delivered</span>
+                </div>
+                <div class="stat">
+                    <h4>100%</h4>
+                    <span>Original Custom Work</span>
+                </div>
+                <div class="stat">
+                    <h4>24-48h</h4>
+                    <span>Fast Turnaround</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <details class="card faq-item" open>
+                    <summary>How long will it take to complete?</summary>
+                    <p>Anime PFPs are delivered within <strong>24 hours</strong>. PFP + Banner combos and video clips take <strong>24 to 48 hours</strong> depending on clip length and revision requests.</p>
+                </details>
+                <details class="card faq-item">
+                    <summary>Is there any coupon codes / offers?</summary>
+                    <p>Yes! Order 2 or more PFPs/Clips together and mention code <strong>ANIME10</strong> on WhatsApp to get 10% off your total order.</p>
+                </details>
+                <details class="card faq-item">
+                    <summary>Is there any referral program?</summary>
+                    <p>Absolutely! Refer a friend who places a paid order using your Token Number, and you will receive <strong>1 FREE Anime PFP</strong> on your next request.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suggestions & Contact Section -->
+    <section id="contact" class="section bg-alt">
+        <div class="container contact-grid">
+            
+            <!-- Suggestions Box -->
+            <div class="card">
+                <h3>Drop a Suggestion</h3>
+                <p class="subtext">Want a new character added or have feedback? Let us know!</p>
+                <form id="suggestionForm">
+                    <textarea id="suggestionText" rows="4" placeholder="Write your suggestion here..." required></textarea>
+                    <button type="submit" class="btn-primary">Submit Suggestion</button>
+                </form>
+                <p id="suggestionStatus" class="status-msg"></p>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="card contact-card">
+                <h3>Contact & Social Handles</h3>
+                <p class="subtext">Reach out directly for custom inquiries, bulk orders, or order tracking.</p>
+                <div class="social-links">
+                    <a href="https://wa.me/919876543210" target="_blank" class="social-btn wa">WhatsApp: +91 98765 43210</a>
+                    <a href="https://instagram.com" target="_blank" class="social-btn ig">Instagram: @animesell.edits</a>
+                    <a href="https://youtube.com" target="_blank" class="social-btn yt">YouTube: ANIME SELL Official</a>
+                    <a href="mailto:animesell@example.com" class="social-btn em">Email: animesell@example.com</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ANIME SELL. All Rights Reserved. Hand-crafted Anime Edits.</p>
+    </footer>
+
+    <!-- Character Selection Pop-Up Modal -->
+    <div id="characterModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModalBtn">&times;</span>
+            <span class="modal-tag">Character Selected</span>
+            <img id="modalImage" src="" alt="Selected Anime Character">
+            <h3 id="modalTitle">Character Name</h3>
+            <p id="modalSeries">Anime Series</p>
+            <button class="btn-primary" id="confirmCharacterBtn">Continue with this Character</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
